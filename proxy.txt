@@ -1,0 +1,5 @@
+# Add your proxies here (one per line)
+# Format: http://user:pass@ip:port
+# Example:
+# http://user:pass@127.0.0.1:8080
+# http://127.0.0.1:8080

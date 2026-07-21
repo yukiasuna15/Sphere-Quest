@@ -1,0 +1,5 @@
+aiohttp>=3.9.0
+aiohttp-socks>=0.8.0
+colorama>=0.4.6
+coincurve>=19.0.0
+pytz>=2023.3

@@ -1,0 +1,38 @@
+# Wallet files (SENSITIVE - never commit)
+wallets/
+*.json
+!package.json
+!package-lock.json
+!tsconfig.json
+
+# Environment
+.env
+.env.local
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env.bak/
+env.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+checkin.log
+bot.log
